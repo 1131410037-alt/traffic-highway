@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+runs/
+frames/
+*.pt
+*.onnx
+*.engine
+best/
+last/
+output.mp4
